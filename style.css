@@ -229,3 +229,10 @@ body.only-orig .nop-wrap{display:none}
   .legend-box button{margin-top:4px;min-height:36px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .slide{transition:none}.gal img{transition:none}}
+
+.dish.has-ph{align-items:center}
+.dish .thumb{width:96px;height:72px;object-fit:cover;border-radius:6px;flex:none;background:#2a2724}
+.dish.has-ph>span:nth-of-type(1){flex:1}
+.gal button{position:relative}
+.gal .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;text-align:left;color:#fff;font-size:16px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+@media (max-width:640px){.dish.has-ph{flex-direction:row;flex-wrap:wrap;align-items:flex-start}.dish.has-ph>span:nth-of-type(1){flex:1;min-width:0}.dish.has-ph .p{width:100%;padding-left:108px}}
