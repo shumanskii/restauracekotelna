@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rezervace | Restaurace Kotelna</title>
+<meta name="description" content="Rezervace stolu v Restauraci Kotelna, Praha 10. Zavolejte na 272 659 683 nebo použijte on-line formulář.">
+<meta property="og:title" content="Rezervace | Restaurace Kotelna">
+<meta property="og:description" content="Rezervace stolu v Restauraci Kotelna, Praha 10. Zavolejte na 272 659 683 nebo použijte on-line formulář.">
+<meta property="og:type" content="restaurant">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Restaurace Kotelna","telephone":"+420272659683","email":"info@restauracekotelna.cz","address":{"@type":"PostalAddress","streetAddress":"Jiříčkové 4","addressLocality":"Praha 10","addressCountry":"CZ"},"servesCuisine":"Česká","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"11:00","closes":"24:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"11:00","closes":"22:00"}],"sameAs":["https://www.facebook.com/restaurace.kotelna/"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#obsah">Přejít na obsah</a>
+<div class="topbar"><div class="wrap">
+<span>Jiříčkové 4, Praha 10</span>
+<span>Po – So 11:00 - 24:00 hod · Ne 11:00 - 22:00 hod</span>
+<span><a href="tel:+420272659683">+420 272 659 683</a></span>
+</div></div>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="index.html" aria-label="Restaurace Kotelna – úvod"><img src="https://restauracekotelna.cz/assets/img/logo.png" alt="Restaurace Kotelna" referrerpolicy="no-referrer" width="194" height="60"></a>
+<button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+<nav class="nav" id="nav" aria-label="Hlavní menu"><a href="jidelni-listek.html">Menu</a><a href="poledni-menu.html">Polední menu</a><a href="akce.html">Události</a><a href="o-nas.html">O nás</a><a href="galerie.html">Galerie</a><a href="kontakt.html">Kontakt</a><a class="btn" href="rezervace.html">Rezervace</a></nav>
+</div></header>
+<main id="obsah">
+<section class="page-head"><div class="wrap">
+<div class="crumbs"><a href="index.html">Úvod</a> / Rezervace</div>
+<h1>Rezervace</h1>
+</div></section>
+<section class="section"><div class="wrap two" style="align-items:flex-start">
+<div class="col" style="flex:0 1 560px"><form class="form-card" id="rezervace-form" data-mail="info@restauracekotelna.cz" data-subject="Rezervace stolu" data-endpoint="https://formspree.io/f/YOUR_FORM_ID" novalidate>
+<h2>Rezervace</h2>
+<p class="sub">Dopřejte si příjemný čas u nás. Svou návštěvu si můžete snadno naplánovat pomocí rezervačního formuláře. Těšíme se na vás.</p>
+<div class="hp" aria-hidden="true"><label>Nevyplňujte <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+<div class="row2">
+<div class="field"><label for="r-j">Jméno *</label><input id="r-j" name="Jméno" type="text" autocomplete="name" required></div>
+<div class="field"><label for="r-t">Telefon *</label><input id="r-t" name="Telefon" type="tel" autocomplete="tel" inputmode="tel" required></div>
+</div>
+<div class="field"><label for="r-e">Email</label><input id="r-e" name="Email" type="email" autocomplete="email"></div>
+<div class="row3">
+<div class="field"><label for="r-d">Datum *</label><input id="r-d" name="Datum" type="date" required></div>
+<div class="field"><label for="r-c">Čas *</label><input id="r-c" name="Čas" type="time" min="11:00" max="23:00" required></div>
+<div class="field"><label for="r-o">Počet osob *</label><input id="r-o" name="Počet osob" type="number" min="1" max="40" value="2" required></div>
+</div>
+<div class="field"><label for="r-z">Zpráva</label><textarea id="r-z" name="Zpráva"></textarea></div>
+<label class="check"><input type="checkbox" name="souhlas" required><span>Souhlasím se zpracováním osobních údajů pro účely rezervace.</span></label>
+<button class="btn block" type="submit">Odeslat rezervaci</button>
+<div class="form-msg" role="status" aria-live="polite"></div>
+</form></div>
+<div class="col">
+<h2 class="h2">Rezervace</h2>
+<p>Zavolejte, nebo použijte on-line formulář</p>
+<p style="font-size:26px;font-family:var(--h)"><a href="tel:+420272659683">+420 272 659 683</a></p>
+<p>Zvýhodněné polední menu. Rezervace na tel. 272 659 683</p>
+<p>OTVÍRACÍ DOBA:<br><b>PO - SO</b> 11:00 - 24:00<br><b>NE</b> 11:00 - 22:00</p>
+<ol class="steps add"><li>Vyplňte datum, čas a počet osob.</li><li>Ozveme se Vám a rezervaci potvrdíme.</li><li>Přijďte si k nám posedět, dobře se najíst a napít.</li></ol>
+</div>
+</div></section>
+</main>
+<footer class="footer">
+<div class="wrap cols">
+<div>
+<h3>Restaurace Kotelna</h3>
+<p>Jiříčkové 4, Praha 10<br><a href="tel:+420272659683">+420 272 659 683</a><br><a href="mailto:info@restauracekotelna.cz">info@restauracekotelna.cz</a></p>
+<p><a href="https://www.facebook.com/restaurace.kotelna/" target="_blank" rel="noopener">Facebook restaurace</a></p>
+</div>
+<div>
+<h3>Otevírací doba</h3>
+<p>PO - SO 11:00 - 24:00<br>NE 11:00 - 22:00</p>
+<p><a href="rezervace.html">Rezervace</a> · <a href="poledni-menu.html">Polední menu</a></p>
+</div>
+<div>
+<h3>Menu</h3>
+<ul><li><a href="jidelni-listek.html">Menu</a></li><li><a href="poledni-menu.html">Polední menu</a></li><li><a href="akce.html">Události</a></li><li><a href="o-nas.html">O nás</a></li><li><a href="galerie.html">Galerie</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="rezervace.html">Rezervace</a></li></ul>
+</div>
+</div>
+<div class="legal"><div class="wrap">
+<p>Provozovatel: Jan Kropáč, Horoušanská 234, 250 81 Nehvizdy. IČ: 04793676.</p>
+<p>Podle zákona o evidenci tržeb je prodávající povinen vystavit kupujícímu účtenku. Zároveň je povinen zaevidovat přijatou tržbu u správce daně online; v případě technického výpadku pak nejpozději do 48 hodin.</p>
+<p>COPYRIGHTS © VALMONT S.R.O. 2020</p>
+</div></div>
+</footer>
+<div class="legend-box" role="region" aria-label="Legenda ukázky">
+<b>Ukázka nového webu</b>
+<span class="k1">■ černě: původní text z restauracekotelna.cz</span><br>
+<span class="k2">■ modře kurzívou: doplněný návrh textu</span>
+<button type="button" id="toggle-add">Skrýt doplněný text</button>
+</div>
+<div class="callbar"><a href="tel:+420272659683">Zavolat</a><a href="rezervace.html" style="background:#262320">Rezervace</a></div>
+<script src="main.js"></script>
+</body>
+</html>
