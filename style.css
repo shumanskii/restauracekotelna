@@ -239,3 +239,15 @@ body.only-orig .nop-wrap{display:none}
 .gal button{position:relative}
 .gal .cap{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;text-align:left;color:#fff;font-size:16px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.75))}
 @media (max-width:640px){.dish.has-ph{flex-direction:row;flex-wrap:wrap;align-items:center}.dish.has-ph .tx{flex:1 1 55%}.dish .thumb-btn{width:84px;height:64px}.dish.has-ph .p{width:100%}}
+/* aligned photo column in menu */
+.mlist .dish{display:grid;grid-template-columns:minmax(0,1fr) 92px 120px;column-gap:16px;align-items:center}
+.mlist .dish>span:first-child{grid-column:1}
+.mlist .dish>.thumb-btn{grid-column:2}
+.mlist .dish>.p{grid-column:3;text-align:right}
+@media (max-width:640px){
+ .mlist .dish{grid-template-columns:minmax(0,1fr) 84px;row-gap:2px}
+ .mlist .dish>.thumb-btn{grid-row:1 / span 2;grid-column:2}
+ .mlist .dish>.p{grid-column:1;grid-row:2;text-align:left;width:auto;padding-left:0}
+ .mlist .dish:not(.has-ph){grid-template-columns:minmax(0,1fr)}
+ .mlist .dish:not(.has-ph)>.p{grid-column:1;grid-row:auto}
+}
