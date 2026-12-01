@@ -51,7 +51,7 @@
   var box = $('#lightbox');
   if (box) {
     var im = $('img', box);
-    $$('.gal button').forEach(function (b) {
+    $$('.gal button, .dish .thumb-btn').forEach(function (b) {
       b.addEventListener('click', function () { im.src = b.getAttribute('data-full'); box.classList.add('on'); $('button', box).focus(); });
     });
     var close = function () { box.classList.remove('on'); im.removeAttribute('src'); };
