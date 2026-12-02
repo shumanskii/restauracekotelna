@@ -60,6 +60,16 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   }
 
+  // category nav arrows
+  var cn = $('.catnav');
+  if (cn) {
+    var sc = $('.wrap', cn);
+    var mk = function (cls, t, d) { var b = document.createElement('button'); b.type = 'button'; b.className = 'arr ' + cls; b.setAttribute('aria-label', d > 0 ? 'Další' : 'Předchozí'); b.textContent = t; b.addEventListener('click', function () { sc.scrollBy({ left: d * sc.clientWidth * 0.7, behavior: 'smooth' }); }); cn.appendChild(b); };
+    mk('l', '‹', -1); mk('r', '›', 1);
+    var upd = function () { cn.classList.toggle('has-l', sc.scrollLeft > 8); cn.classList.toggle('has-r', sc.scrollLeft + sc.clientWidth < sc.scrollWidth - 8); };
+    sc.addEventListener('scroll', upd); window.addEventListener('resize', upd); upd();
+  }
+
   // forms: Formspree if configured, otherwise mailto
   $$('form[data-mail]').forEach(function (form) {
     var msg = $('.form-msg', form);
