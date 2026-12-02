@@ -265,3 +265,7 @@ body.only-orig .nop-wrap{display:none}
 .catnav::after{right:0;background:linear-gradient(270deg,var(--paper),transparent)}
 .catnav.has-l::before,.catnav.has-r::after{opacity:1}
 @media (max-width:860px){.catnav .arr{display:none!important}}
+/* event poster: show whole image, no crop */
+.event{align-items:center}
+.event .pic{min-height:0;background:none;align-self:stretch;display:flex;align-items:center;justify-content:center;background:#2a2724}
+.event .pic img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
